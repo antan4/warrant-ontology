@@ -1,5 +1,6 @@
 # WARRaNT KG Ontology
 
+
 Formal OWL/RDF ontology for the **WARRaNT Knowledge Graph** — a Horizon Europe RIA project (101202581) developing a federated methodology and tools to assure the dependability of waterborne digital systems.
 
 https://warrant-project.eu/
